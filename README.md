@@ -35,6 +35,8 @@ This module strictly fulfills the required objectives:
    cp .env.example .env
    # Edit .env with your BINANCE_API_KEY and BINANCE_API_SECRET
    ```
+BINANCE_API_KEY=IeHjylXAp2nomQLXL8pYVSP2MWOBfYT8jyjm1eRN2eUQdeR9Q79MsSYWivPHNayV
+BINANCE_API_SECRET=WzXqZGxbtobyaA0yhU7WWjYyD08eoNcEEluc5t5HZhsKK4uJI2Kk2A7SLOvfE76j
 
 ## Usage Guidelines & Examples
 
